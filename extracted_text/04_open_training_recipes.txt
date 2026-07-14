@@ -1,0 +1,1735 @@
+Open Training Recipes for
+   Accelerating
+Reasoning       the Science
+          in Language       of
+                         Models
+     Open Language Models
+          Hanna Hajishirzi
+AI is here today due to open scientiﬁc
+practices and fully open models
+Are we done with scientiﬁc LM
+research and innovation?
+Research Still Needed
+     Science of      Extend LMs        Use LMs in
+     LMs             Beyond Text       Real World
+
+                     LMs for
+     Improve LMs                       LM Agents
+                     Science
+
+     Build Next
+     generation of   LMs for Health    Planning
+     LMs
+
+     Test-time       Mitigate LMs      Eicient
+     Inference       Risk and Biases   Models
+To facilitate innovation and
+accelerate the science of LMs
+              “AI institutes relying on proprietary models is like astronomy research
+              about the solar system based on pictures printed in newspapers.”
+
+
+
+
+   We need language models
+      that are fully open.
+
+Transparent            Reproducible                        Accessible
+           Open Ecosystem to
+Accelerate Innovation in Language Models
+Fully open ecosystem
+
+                                         o
+                                     OLMpen AI
+Develop, study, and advance LMs      Trul
+                                          y   o
+
+
+                                                               Data         Hardware
+
+Open, documented, and reproducible
+
+
+Empower AI community
+                                                   Open                      Closed
+                                                  weight   Infrastructure      API
+                                                  models                     models
+Public AI literacy
+                                                Test-time
+  Pre training           Post Training
+                                                Inference
+
+
+
+
+Many slides from:
+Yizhong Wang, Nathan Lambert, Hamish Ivison, Faeze Brahman,
+Niklas Muennigho
+                                       Test time
+Pre training    Post Training
+                                        Scaling
+
+                                       S1
+         2               -Instruct
+               OpenInstruct Toolkit
+               Safety Data & Toolkit
+       2
+
+
+
+
+OLMo2 on par or beer than Llama3, Qwen2.5
+rivals DeepSeek and GPT4-o
+                                                Test-time
+  Pre training          Post Training
+                                                Inference
+
+
+
+
+Many slides from:
+  Yizhong Wang, Nathan Lambert, Hamish Ivison, Faeze Brahman
+        Building a modern LLM
+
+
+
+
+Pre-training               Post-training
+                      Building a modern LLM
+
+
+
+
+              Pre-training                  Post-training
+
+
+
+
+Predict the next word in various contexts
+                      Building a modern LLM
+                                                         Follow instructions
+
+                                            Serve apps                           Chat
+
+
+              Pre-training                                   Post-training
+
+
+                                            Avoid harm                         Use tools
+
+Predict the next word in various contexts
+                                                                Reason
+Post Training for Alignment with Human Preferences
+
+
+
+
+           Post-training
+
+
+
+
+                               [Photo by @FanaHOVA on X]
+Post Training for Tool Use /Agents
+
+
+                                     Searching
+
+
+
+
+          Post-training
+
+                                     Code
+                                     Execution
+Post Training for Reasoning
+
+
+
+
+          Post-training
+                                  Building a modern LLM
+
+
+                           Data      Models   Algorithms
+
+
+
+
+Mr. an M s. Dur y, of
+nu r u , Pri Dr e, we
+po t a t         t we
+pe c y o m , t a k
+ve m . The      r el
+pe     yo 'd e c      be
+in v i n h s an
+m te u , be e t     j
+di 't o d h h o s .
+
+                           Data                 Training   Evaluation
+       Building a modern LLM
+
+
+                 Data
+• comes from different sources
+                                 Post-training
+• in different forms
+
+• targets for different
+  capabilities
+How to use the right data in the right way?
+
+                       Data
+      • comes from different sources
+                                       Post-training
+      • in different forms
+
+      • targets for different
+        capabilities
+       [Wang*, Ivison* et al., 2023]
+
+       [Ivison*, Wang* et al., 2023]
+
+       [Ivison, Wang et al., 2024]
+
+          [Lambert, …, Wang,
+Tülu     Dasigi, Hajishirzi, 2024]
+           : Open Instruction Tuning Recipe
+u
+
+
+
+
+Best recipe for
+instruction data
+Jun 2023
+                   Best open model with
+                   preference data
+                   Nov 2023               Systematic study of
+                                          DPO vs PPO
+                                          June 2024
+Open models & data
+                                  Open post-training recipe
+
+
+                 Tülu 1→2→2.5→3
+
+
+   Tülu 1
+ [Wang et al.,                      Tülu 3 [Lambert et al., Arxiv
+NeurIPS 2023]                                  2024]
+Open models & data
+                                              Open post-training recipe
+
+
+                 Tülu 1→2→2.5→3
+
+
+   Tülu 1
+ [Wang et al.,                                   Tülu 3 [Lambert et al., Arxiv
+NeurIPS 2023]                                               2024]
+                 Fully-open LM
+
+
+
+
+                                 OLMo [Groeneveld et al., ACL
+                                          2024]                                  27
+Open models & data
+                                              Open post-training recipe
+
+
+                 Tülu 1→2→2.5→3
+
+
+   Tülu 1
+ [Wang et al.,                                   Tülu 3 [Lambert et al., Arxiv
+NeurIPS 2023]                                               2024]
+                 Fully-open LM
+
+
+
+
+                                 OLMo [Groeneveld et al., ACL
+                                          2024]
+       Training Recipe
+
+
+                            29
+                                      Veriﬁer
+
+
+
+                                       RLVR
+
+Pre-training
+               Base Model        Instruction-tuning   Tulu 3
+
+
+                                    Pref Tuning
+
+
+                                      Reward
+                                      Model
+Getting Ingredients to Start With
+
+Successful adaptation starts with:
+ 1.   Meaningful evaluations for
+      targeted skills
+
+2.    Prompts of representative queries
+      for said skills
+
+3.    Check for Licenses
+
+4.    Decontamination
+       Supervised Finetuning
+       (a.k.a Instruction Tuning)
+
+
+                            31
+                                      Veriﬁer
+
+
+
+                                       RLVR
+
+Pre-training
+               Base Model        Instruction-tuning   Tulu 3
+
+
+                                    Pref Tuning
+
+
+                                      Reward
+                                      Model
+Supervised Finetuning
+● SFT (or Instruction tuning): Finetuning pretrained LMs with prompts and completions
+
+
+             Answer these questions one by one …         Give me a questionnaire for MBTI test.
+
+
+     Summarize the following document …
+
+
+   Write a love letter to my wife, mentioning …
+
+
+        Write a python code that can call the google   Extract the key points from the
+        map API …                                      following meeting transcript …
+Data Curation
+                 • Costly
+                 • Time-consuming
+                 • High variance
+    How to
+  source data?
+Data Curation
+                       • Costly
+                       • Time-consuming
+                       • High variance
+    How to
+  source data?
+
+
+
+
+                 Self-Instruct [Wang et al., ACL
+                              2023]
+                                                   34
+Synthetic data
+                        • Costly
+                        • Time-consuming
+                        • High variance               Combining              ?
+     How to
+   source data?
+                                                         Hybrid Preferences
+                                                    [Miranda*, Wang* et al., 2023]
+
+
+
+
+                  Self-Instruct [Wang et al., ACL
+                               2023]
+Data Curation
+
+
+
+                          36
+
+
+
+
+                                                                   Self-Instruct,
+   NaturalInstructions,
+                               Super-NaturalInstructions,        [Wang et al. 2023]
+   [Mishra et al 2022]
+                                  [Wang et al. 2022]
+
+
+
+
+      FLAN_v1,
+    [Wei et al 2022]                  InstructGPT,          Lots of instruction datasets …
+                                     [Wei et al 2022]
+Supervised Finetuning: The role of data
+
+Two repeated and parallelizable tracks:
+1. Data curation: Curate data given targeted capabilities
+
+2. Data mixing: Mix data across capabilities
+
+    a. Substantial eort in ﬁltering data while maintaining performance.
+    b. Start fully with mixing before curation.
+             Tülu 1: instruction tuning data mixing
+
+      SuperNI
+        CoT
+       Flan V2           created by human
+        Dolly
+  Open Assistant 1
+    Self-instruct
+Unnatural Instructions
+       Alpaca            synthesized with
+   Code-Alpaca
+   GPT4-Alpaca
+                         GPT-3/4
+        Baize
+     ShareGPT
+             Tülu 1: instruction tuning data mixing
+                         Chat (vibe)
+
+      SuperNI
+        CoT
+       Flan V2
+        Dolly
+  Open Assistant 1
+    Self-instruct
+Unnatural Instructions
+       Alpaca
+   Code-Alpaca
+   GPT4-Alpaca
+        Baize
+     ShareGPT
+             Tülu 1: instruction tuning data mixing
+                         Chat (vibe)   Knowledge   Reasoning   Coding   Multilinguality   Safety
+
+      SuperNI
+        CoT
+       Flan V2
+        Dolly
+  Open Assistant 1
+    Self-instruct
+Unnatural Instructions
+       Alpaca
+   Code-Alpaca
+   GPT4-Alpaca
+        Baize
+     ShareGPT
+             Tülu 1: instruction tuning data mixing
+                         Chat Knowledge Reasoning Coding Multiling Safety   Average
+                                                         .
+      SuperNI
+        CoT
+       Flan V2
+        Dolly
+  Open Assistant 1
+    Self-instruct
+Unnatural Instructions
+       Alpaca
+   Code-Alpaca
+   GPT4-Alpaca
+        Baize
+     ShareGPT
+
+
+ Human + Synthetic
+What type of data is useful for reasoning?
+● Response to reasoning queries are more than simple ﬁnal answer
+
+ Question: A store has a "Buy 2 Get 1 Free" deal on shirts. Each shirt costs $25. If
+ Sarah wants to buy 7 shirts, how much will she spend?
+
+ Chain-of-Thought Output:
+                                                                                              Requires
+ Let me break this down:
+ 1. With "Buy 2 Get 1 Free", every 3 shirts will cost the price of 2
+                                                                                              step-by-step
+ 2. 7 shirts can be grouped as: 2 complete sets (6 shirts) + 1 remaining shirt                thought process
+ 3. For the complete sets: * 6 shirts = 2 × (2 paid + 1 free) * Cost = 2 × (2 × $25) = $100   (aka CoT)
+ 4. For the remaining 1 shirt: * Cost = 1 × $25 = $25
+ 5. Total cost = $100 + $25 = $125
+
+ Therefore, Sarah will spend $125
+
+
+
+
+                                                                                                                42
+Why Chain-of-Thought data for reasoning?
+Chain of Thought data
+
+󰗧 helps models handle complex, multi-step problems easier
+
+󰗧 reveals the model’s reasoning process43
+
+
+
+
+󰗧 makes it easier to spot errors in logic thus more trustworthy
+
+󰗧 resembles human thought process
+
+But …
+
+󰗬 Manual annotation challenges:
+
+    • time and cost intensive
+
+    • often requires expert annotations
+
+    • Diicult to scale
+Why Chain-of-Thought data for reasoning?
+
+ CoT …
+
+ 󰗧 helps models handle complex, multi-step problems easier
+
+ 󰗧 reveals the model’s reasoning process
+                                     44
+
+
+
+
+ 󰗧 makes it easier to spot errors in logic thus more trustworthy
+
+ 󰗧 resembles human thought process
+
+ But …
+
+ 󰗬 Manual annotation challenges:
+
+     • time and cost intensive                                Expensive
+                                                          Time Consuming
+     • often requires expert annotations                 Not diverse enough
+     • Diicult to scale
+Our Approach: Hybrid Data Creation
+
+
+                    45
+
+
+
+
+    Data mixing &
+       selection
+    from existing
+      resources
+Our approach: Hybrid Data Creation
+
+
+                                           • Enable targeting specific
+                                             skills (e.g., math, code,
+                                             precise instruction
+                     46
+
+
+
+
+                                             following)
+                                           • Ensure high diversity
+     Data mixing &        Persona-driven
+                                           • Enable Scaling
+        selection         Data Synthesis
+     from existing
+       resources
+Persona-driven Data generation for Scalability and Improved Diversity
+
+
+
+
+                                  47
+
+
+
+
+                    Photo from Ge et al. 2024
+Persona-driven Data generation for Scalability and Improved Diversity
+
+
+
+
+                                  48
+
+
+
+
+                    Photo from Ge et al. 2024
+Persona-driven Data generation for Scalability and Improved Diversity
+
+
+
+
+                                 49
+
+
+
+
+    ~250K Personas
+                                                 a coding problem     Precise Instruction Following
+
+                      ~150k hard math problems
+                      ~50k grade school math
+                      problems                   ~35k python coding       ~30k IF data
+Persona-driven Data generation for Scalability and Improved Diversity
+
+
+
+
+                                 50
+
+
+
+
+    ~250K Personas
+                                                  a coding problem    Precise Instruction Following
+
+                      ~150k hard math problems
+                      ~50k grade school math
+                      problems                   ~35k python coding       ~30k IF data
+
+
+
+
+                                                                 GPT-4o /
+                                                                 Claude-sonnet
+                              Generate step-by-step solutions for {a math problem}
+Impact of Persona-Driven Math Data
+                                                persona-driven synthetic
+                   public datasets    X         math problems
+
+            - General purpose (50K)   %   - Hard math problems (150K)
+            - NuminaMath-TIR (~64K)
+                        51
+                                          - Grade school math (~50K)
+Impact of Persona-Driven Math Data
+
+  Adding more persona-driven math data,
+  consistently improve MATH performance
+                               52
+Impact of Persona-Driven Math Data
+
+  Adding more persona-driven math data,   -   GSM8k improves (less than math)
+  consistently improve MATH performance
+                               53
+                                          -   Adding grade-school math helps
+Improving data quality via voting / self-consistency
+
+
+
+                              54
+
+
+
+
+                                          Reasoning path   Answer
+
+
+
+
+Remove instances with no majority vote!
+Less data, Same or Better Performance
+              Using only ~60% of the data, we are
+              still able to main the performance in
+              MATH and improve in GSM8K
+                        55
+Other approaches to generate COT data
+
+1. Manual Human Annotation (e.g., GSM8K dataset): Annotators write step by step solutions
+  ● High-quality reasoning traces
+  ● Limited scale (only 7K)         56
+
+
+
+
+  ● Lack of diversity in reasoning styles
+2. Program-Aided Language Models (PAL): Convert math problems into Python code execution traces
+  • Guarantee correctness through execution
+  • Less natural language reasoning, less intuitive
+  • Limited to problems that can be coded
+3. Self-generated COT (self-ask): using LLMs to generate their reasoning paths
+  • Scalable to many problems
+  • Quality highly dependent on base model
+                Capability-driven data mixing
+       Core capabilities
+
+                   Chat
+  Knowledge
+                     Reasoning             Better
+
+                                                           SFT
+       Coding                          Human + Synthetic
+
+          Safety     Multilinguality
+                                         data mix
+Math
+        Precise instruction
+        following
+               …
+Data mixing for SFT
+
+
+
+
+  Training on real user interactions with strong models is helpful almost
+  across the board.
+
+  Safety training is largely orthogonal to the other skills.
+
+  Persona-based data synthesis is very useful for targeting new skills.
+SFT performance potential
+
+
+
+
+  Lambert, Nathan et al. 2024. Tülu 3.
+      Step 2: Preference tuning
+
+
+                            60
+                                      Veriﬁer
+
+
+
+                                       RLVR
+
+Pre-training
+               Base Model        Instruction-tuning   Tulu 3
+
+
+                                    Pref Tuning
+
+
+                                      Reward
+                                      Model
+Step 2: Preference ﬁnetuning
+Preference judgments            Aligning to human preferences gives:
+
+Input: Write a haiku about AI    ●   Stronger training inﬂuence for style
+                                     and chat evaluations (e.g.
+Output 1: Sure, here’s a             ChatBotArena).
+haiku: …                         ●   Continue building capabilities of
+                                     skills from SFT, but lower absolute
+Output 2: Sorry, I cannot            magnitude of improvements.
+help you with that.
+Step 2: Preference ﬁnetuning
+                                                     Preference judgments
+Aligning to human preferences gives:
+
+ ●   Stronger training inﬂuence for style and chat   Input: Write a haiku
+     evaluations (e.g. ChatBotArena).                about AI
+
+                                                     Output 1: Sure, here’s a
+ ●   Continue building capabilities of skills from
+                                                     haiku: …
+     SFT, but lower absolute magnitude of
+     improvements.                                   Output 2: Sorry, I cannot
+                                                     help you with that.
+           Learning from human / AI feedback
+
+          Prompt : Explain the moon landing to a 6-year-old in a few sentences.
+
+              Response                                                     Response
+                                                        The moon landing was when some brave astronauts flew a
+ In 1969, astronauts Neil Armstrong and Buzz Aldrin     special spaceship all the way to the moon! They drove a
+ walked on the Moon for the first time, while Michael   little car called the Lunar Module and walked on the moon's
+ Collins stayed in the spaceship. They explored and     surface, leaving footprints in the dust. They even planted a
+ collected moon rocks, showing the world that humans    flag and brought back some moon rocks to show everyone
+ could visit another world in space.                    on Earth. It was a big adventure!
+
+
+
+
+Preference
+ instance
+           Learning from human / AI feedback
+
+           Prompt : Explain the moon landing to a 6-year-old in a few sentences.
+
+              Response                                                         Response
+                                                            The moon landing was when some brave astronauts flew a
+ In 1969, astronauts Neil Armstrong and Buzz Aldrin         special spaceship all the way to the moon! They drove a
+ walked on the Moon for the first time, while Michael
+ Collins stayed in the spaceship. They explored and
+ collected moon rocks, showing the world that humans
+ could visit another world in space.
+                                                        <   little car called the Lunar Module and walked on the moon's
+                                                            surface, leaving footprints in the dust. They even planted a
+                                                            flag and brought back some moon rocks to show everyone
+                                                            on Earth. It was a big adventure!
+
+
+
+
+Preference                                      B is more engaging and
+                                                                                          RLHF
+ instance                                       suitable for 6-year-old
+           Learning from human / AI feedback
+
+           Prompt : Explain the moon landing to a 6-year-old in a few sentences.
+
+              Response                                                         Response
+                                                            The moon landing was when some brave astronauts flew a
+ In 1969, astronauts Neil Armstrong and Buzz Aldrin         special spaceship all the way to the moon! They drove a
+ walked on the Moon for the first time, while Michael
+ Collins stayed in the spaceship. They explored and
+ collected moon rocks, showing the world that humans
+ could visit another world in space.
+                                                        <   little car called the Lunar Module and walked on the moon's
+                                                            surface, leaving footprints in the dust. They even planted a
+                                                            flag and brought back some moon rocks to show everyone
+                                                            on Earth. It was a big adventure!
+
+
+
+
+Preference                                      B is more engaging and
+                                                                                          RLAIF
+ instance                                       suitable for 6-year-old
+Step 2: Unpacking RLHF
+Step 2: Unpacking RLHF
+
+
+            Environment
+
+
+
+                      Reward
+
+    State                  Action
+
+
+
+            Policy:
+          Step 2: Unpacking RLHF
+
+
+                         Environment
+
+
+
+                                   Reward
+
+              State                     Action
+Prompt:
+
+
+                      LM Policy:
+          Step 2: Unpacking RLHF
+
+
+                         Environment
+
+
+
+                                   Reward
+
+              State                     Action
+Prompt:                                          Response:
+
+
+                      LM Policy:
+          Step 2: Unpacking RLHF
+
+                Reward model
+
+
+
+
+                                Reward
+
+              State                  Action
+Prompt:                                       Response:
+
+                      LM
+                      Policy:
+                     Step 2: Unpacking RLHF
+ Preference data:
+                           Reward model
+         Prompt:
+       Responses:
+       Preference:
+
+                                              Reward
+Policy training data:
+                         State                         Action
+        Prompt:                                                 Response:
+
+
+                                 LM Policy:
+
+
+
+                           [Christiano et al., 2017]
+                     Step 2: Unpacking RLHF
+ Preference data:
+                           Reward model
+         Prompt:
+       Responses:
+       Preference:
+
+                                           Reward
+Policy training data:
+                         State                       Action
+        Prompt:                                               Response:
+
+
+
+
+           PPO
+           training:
+                            [Shulman et al., 2017]
+                                             π: LLM policy
+RLHF objective → PPO                         πθ: base LLM
+                                             x: prompt
+                                             y: completion
+
+
+
+
+   Optimize “reward” inspired ▲   ▲ Constrain the model to
+   by human preferences           stay close to the base LM
+                                  (preferences are hard to
+                                  model)
+What if we just use gradient ascent on this equation?
+
+
+
+The answer, with some math, is:
+Direct Preference Optimization (DPO)
+
+
+
+
+                                           Rafailov, Sharma, Mitchell et al. 2023
+                     Step 2: Unpacking RLHF
+ Preference data:
+                           Reward model
+         Prompt:
+       Responses:
+       Preference:
+                            Train              Reward
+Policy training data:
+                         State                             Action
+        Prompt:                                                     Response:
+
+
+
+
+   DPO
+   training:
+                                 [Rafailov et al., 2023]
+Preference Tuning Optimization Algorithm
+
+                                 Proximal Policy Optimization (PPO;
+                                 Schulman et al., 2017) ﬁrst trains a reward
+                                 model and then uses RL to optimize the
+                                 policy to maximize those rewards.
+
+                                 Direct Preference Optimization (DPO;
+                                 Rafailov et al., 2024) directly optimizes the
+                                 policy on the preference dataset; no
+                                 explicit reward model.
+
+                                 SimPO (Meng et al., 2024) does not use a
+                                 reference model.
+
+                                 Length-normalized DPO normalizes
+                                 log-likelihoods of preferred and rejected
+                                 responses by their lengths.
+Preference Tuning Optimization Algorithm
+
+PPO consistently outperforms
+DPO, but at the cost of:
+ ● Implementation complexity
+ ● Memory usage, and
+ ● Throughput
+
+
+ Normally can get ~1% improvement
+  from switching from DPO to PPO
+                  DPO vs. PPO
+       DPO                         PPO
+
+
+Preference
+                     Preference          Reward Model
+Data
+                     Data
+
+
+
+                                         Generations
+   Policy Model
+
+
+
+                         Prompts          Policy Model
+                What components matter for LMs?
+Performance
+  Average
+
+
+
+
+              Initial SFT
+                What components matter for LMs?
+
+
+                       DPO w.
+Performance
+
+
+
+
+                         weak
+  Average
+
+
+
+
+                       pref. data
+
+
+
+
+              Initial SFT
+                What components matter for LMs?
+
+                                    DPO w.
+                                     better
+                       DPO w.
+Performance
+
+
+
+
+                                    pref. data
+                         weak
+  Average
+
+
+
+
+                       pref. data
+
+
+
+
+              Initial SFT
+                What components matter for LMs?
+                                                       PPO w.
+                                                 DPO    bigger
+                                                  ↓    reward
+                                    DPO w.             model
+                                                 PPO
+                                     better
+                       DPO w.
+Performance
+
+
+
+
+                                    pref. data
+                         weak
+  Average
+
+
+
+
+                       pref. data
+
+
+
+
+              Initial SFT
+                What components matter for LMs?
+                                                       PPO w.
+                                                                 PPO w.
+                                                 DPO    bigger
+                                                                  mixed
+                                                  ↓    reward
+                                    DPO w.                       prompts
+                                                 PPO   model
+                                     better
+                       DPO w.
+Performance
+
+
+
+
+                                    pref. data
+                         weak
+  Average
+
+
+
+
+                       pref. data
+
+
+
+
+              Initial SFT
+                      What components matter for LMs?
+                                                                                     PPO w.
+                                                                                                  PPO w.
+                                                                    DPO               bigger
+                                                                 Algorithm           Model         mixed
+                                                                                                    Data
+                                                                     ↓               reward
+                                                 DPO
+                                                 Data w.                                          prompts
+                                                                    PPO              model
+                                                  better
+                               DPO w.
+      Performance
+
+
+
+
+                             Algorithm           pref. data
+                                weak
+        Average
+
+
+
+
+                              pref. data
+
+
+
+
+                    Initial SFT
+
+                                           Ivison*, Wang* et al. 2023; Ivison, Wang et al. 2024
+Part 3: Open models & data                                                                                  84
+Takeaways
+
+ ● Most important factor: High quality data
+
+ ● PPO beer than DPO in performance, but the cheapness
+   of DPO makes it more practical for development
+
+ ● Scaling RMs does not always yield beer downstream
+   models!
+
+ ● Using in-domain prompts can yield further performance
+   improvements
+Putting all these for Tulu 3
+
+
+
+
+                               86
+Putting all these for Tulu 3
+
+
+
+
+• We reﬁned and scaled up the Ultrafeedback [Cui et al., 2023] for preference data generation.
+
+                                                                                                 87
+Putting all these for Tulu 3
+
+
+
+
+ • We experimented with SimPO [Meng et al., 2024], but ended up with the
+  length-normalized DPO.
+                                                                           88
+ Step 2: Tulu 3 Preference tuning
+
+
+
+
+Using SFT vs new prompts   Off- vs On-policy preferences   Different LM Judges
+
+
+
+
+                                                                                 89
+      Step 3: RLVR
+
+
+                            90
+                                      Veriﬁer
+
+
+
+                                       RLVR
+
+Pre-training
+               Base Model        Instruction-tuning   Tulu 3
+
+
+                                    Pref Tuning
+
+
+                                      Reward
+                                      Model
+Over-optimization
+Over-optimization
+Over-optimization
+Perils of over-optimization
+               Why? Neural RM…
+
+
+
+What is a
+Tulu? A Tulu
+                                 Score: 10.5
+is a camel
+that…
+               Why? Neural RM…
+
+
+
+What is a
+Tulu? A Tulu                     Score: 10.5
+is a camel
+that…
+         Simplifying the reward model:
+             rule-based rewards
+
+
+                         if answer == gold label:
+   What is                  return 1
+                                                        Score: 1
+   2+2? 4.               else:
+                            return 0
+
+
+
+Can we just remove this complex setup and use simpler ‘models’…?
+Tülu 3: RL with verifiable rewards
+
+            Reward model                 ��Problems (e.g., math) have
+                                              ground truth answers, but
+                                              no good thinking process.
+
+                               Reward
+
+          State                     Action
+Prompt:                                         Response:
+
+
+                  LM Policy:
+     Tülu 3: RL with verifiable rewards
+Reward model    Verification function
+                            1 if correct
+                            0 otherwise
+
+
+
+                                    Reward
+
+               State                       Action
+    Prompt:                                         Response:
+
+
+                       LM Policy:
+          Tülu 3: RL with verifiable rewards
+
+    GSM8K training set              Verification function
+                                             1 if correct
+     MATH training set
+                                             0 otherwise
+
+Precise instruction following
+                                                     Reward
+
+                                State                       Action
+          Prompt:                                                    Response:
+
+
+                                        LM Policy:
+          Tülu 3: RL with verifiable rewards
+
+    GSM8K training set               Verification function
+Any supervised training?
+                                              1 if correct
+    MATH training set
+• w. ground truth answers                     0 otherwise
+
+•Precise
+    w.o. instruction following
+          thinking process
+                                                      Reward
+
+                                 State                       Action
+         Prompt:                                                      Response:
+
+
+                                         LM Policy:
+                         Tülu 3: RL with verifiable rewards
+
+                  GSM8K training set                  Verification function
+                                                                               R1
+                                                               if correct
+                  MATH training set
+                                                               otherwise
+             Precise instruction following
+                                                                     Reward
+
+                                                State                       Action
+                        Prompt:                                                           Response:
+
+
+                                                        LM Policy:
+
+
+
+
+Part 3: Open models & data                   Lambert, …, Wang, Dasigi, Hajishirzi, 2024               10
+Step 3: Reinforcement learning w. veriﬁable rewards
+
+  • ✅ Gold ﬁnal answers or veriﬁable constraints.
+  • ❌ intermediate chain of thoughts or not matching model.
+  • Classical RL! (We used PPO for optimization)
+  • We tried it using three datasets.
+
+
+
+
+                                                              1
+                                                              0
+                                                              3
+                    Experimental Setup
+1. Start from Tulu 3 DPO and SFT
+
+2. Use a targeted dataset + paired veriﬁer
+
+3. Train with PPO
+
+                         Evaluation          Training Data
+
+
+                         GSM8k        GSM8k train set (~7k)
+
+                          MATH        MATH train set (~7k)
+
+                          IFEval      IF persona set(~15k)
+
+                          BBH          Flan dataset (~90k)
+                     Experimental Setup
+1. Start from Tulu 3 DPO and SFT
+           1
+2. Use a targeted
+           0      dataset + paired veriﬁer
+           5
+
+
+3. Train with PPO
+                     Experimental Setup
+1. Start from Tulu 3 DPO and SFT
+           1
+2. Use a targeted
+           0      dataset + paired veriﬁer
+           6
+
+
+3. Train with PPO
+RL ﬁnetuning
+Training curves
+
+
+
+
+https://github.com/all
+enai/open-instruct
+Training Curves
+
+
+
+
+GSM8k
+    Training Curves
+
+
+1
+0
+9
+
+
+    GSM8k        MATH
+    Training Curves
+
+
+1
+1
+0
+
+
+    GSM8k               MATH
+
+
+     No over-optimisation!
+    Training Curves
+
+
+1
+1
+1
+
+
+    GSM8k        MATH
+
+
+
+
+    IFEval
+    Training Curves
+
+
+1
+1
+2
+
+
+    GSM8k        MATH
+
+
+
+
+    IFEval       BBH
+What training looks like
+“It just works” → lots of improvements to ﬁnd with near-term research.
+Example: OLMo 2 chaining multiple RLVR stages
+RLVR is not really new!
+
+   Doing RL against binary / sparse signals is not that new. What has
+   changed?
+Make it easier: Veriﬁable, rule-based rewards
+
+  Doing RL against binary / sparse signals is not that new. What has
+  changed?
+
+  A: base model quality (and knowledge of CoT)
+Step 3: Reinforcement learning w. veriﬁable rewards
+                     Breaking it down…
+Tülu 3 Smaller Scale: Surpassing cutting-edge models
+                       Open-weight models   Proprietary models
+
+
+
+
+                                                                 11
+                                                                 7
+RLVR works beer at scale
+Expect future improvements!
+       Training Recipe
+
+
+                            12
+                             0        Veriﬁer
+
+
+
+                                       RLVR
+
+Pre-training
+               Base Model        Instruction-tuning   Tulu 3
+
+
+                                    Pref Tuning
+
+
+                                      Reward
+                                      Model
+https://playground.allenai.org/
+                                          Tülu & OLMo
+
+                                     Tülu: Fully-open post-training recipe
+                                                                                              Same
+                                                                                       post-training recipe
+
+
+
+                             Llama base models
+                                                                    OLMo: fully-open LM
+
+
+                                  Groeneveld et al, 2024 (ACL 2024 best theme paper)
+Part 3: Open models & data                                                                                    12
+                               Test-time
+Pre training   Post Training
+                               Inference
+Minimal recipe for Reasoning & Test-time scaling
+Minimal recipe for Reasoning & Test-time scaling
+
+
+
+ Data          Test-time scaling
+  s1K     +      Budget forcing     =     s1
+Data
+      Data: Collect 59K questions
+
+
+s1-prob       Show that the uniform distribution on \\([0,1]\\] is not the convolution of
+                        two independent, identically distributed variables.
+
+
+
+
+s1-teasers   Suppose you roll three fair 100-sided die. What is the expected value of
+                                          the lowest roll?
+
+
+
+
+                                                                                   …
+Data Filtering
+                             59K
+                 Quality
+                             52K
+                 Diiculty
+
+                             24K
+                 Diversity
+                             1K
+                      Distill reasoning traces & answers
+
+An often-repeated fun fact is that humans produce more power per unit volume than stars. If the sun were the
+same size, but it produced the same amount of power per unit volume as a human, what would its surface
+temperature be?...
+                      Distill reasoning traces & answers
+
+An often-repeated fun fact is that humans produce more power per unit volume than stars. If the sun were the
+same size, but it produced the same amount of power per unit volume as a human, what would its surface
+temperature be?...
+
+
+
+
+        s1: Google Gemini
+ The problem asks for the surface temperature of
+ the sun if it had the same size but produced
+ power per unit volume as a human.
+
+ First, let's find the power density of a human…
+                      Distill reasoning traces & answers
+
+An often-repeated fun fact is that humans produce more power per unit volume than stars. If the sun were the
+same size, but it produced the same amount of power per unit volume as a human, what would its surface
+temperature be?...
+
+
+
+
+        s1: Google Gemini                                            s1.1: DeepSeek r1
+ The problem asks for the surface temperature of           Okay, so there's this fun fact saying that humans
+ the sun if it had the same size but produced              produce more power per unit volume than stars.
+ power per unit volume as a human.                         The question is asking if the Sun were the same
+                                                           size as a human (but with the same power per
+ First, let's find the power density of a human…           unit volume as a human), what would its surface
+                                                           temperature be? The answer choices are given,
+                                                           and I need to figure out which one is correct…
+s1K: 1000 high-quality, difficult & diverse samples
+Test-time scaling
+Budget Forcing
+
+
+                 Force model to
+                 think longer by
+                 adding “Wait”
+Training & Results
+Test Time Scaling Results
+Zooming In
+Sequential vs. Parallel Test Time Scaling Method
+Data Ablations   Scaling Ablations
+ Scaling Ablations
+
+
+BF = Budet Forcing
+
+T/S/C-CC =
+Token/Step/Class-
+Conditonal Control
+
+
+RS = Rejection Sampling
+                            s1: Simple test-time scaling
+ 1)   Train sample-efficient reasoning model
+
+
+                           1000 diverse
+                           samples
+
+
+
+
+Better MATH
+than o1
+
+
+
+
+                                               arxiv.org/abs/2501.19393
+                            s1: Simple test-time scaling
+ 1)   Train sample-efficient reasoning model                2) Scale performance at test-time with budget forcing
+
+
+                           1000 diverse                                                        Force model to
+                           samples                                                             think longer by
+                                                                                               adding “Wait”
+
+
+
+
+Better MATH
+than o1                                                  Scale
+                                                         performance
+
+
+
+                                               arxiv.org/abs/2501.19393
+                                     Test-time
+Pre training         Post Training
+                                     Inference
+
+
+
+
+ Open Pre Training
+“Base” models via two stage training
+                         warmup to
+         learning        max (3e-4)
+         rate
+
+
+          3e-4
+
+
+
+
+         5e-5
+
+
+            0                                                       tokens
+           <10B tokens           Trillions of tokens   50B tokens
+“Base” models via two stage training
+         learning
+         rate
+
+
+          3e-4                     cosine decay
+                                   to 5e-5
+
+
+
+
+         5e-5
+
+
+            0                                                  tokens
+           <10B tokens   Trillions of tokens      50B tokens
+“Base” models via two stage training
+         learning
+         rate
+
+
+          3e-4
+
+
+
+
+                                                       linear to 0
+         5e-5
+
+
+            0                                                   tokens
+           <10B tokens   Trillions of tokens   50B tokens
+“Base” models via two stage training
+         learning
+         rate
+                                    Pre-training                Mid-training
+
+          3e-4
+
+
+
+
+                                                           linear to 0
+         5e-5
+
+
+            0                                                         tokens
+           <10B tokens   Trillions of tokens       50B tokens
+“Base” models via two stage training
+
+                                   Pre-training                        Mid-training
+                                  ➤ 99% training                      ➤ 1% training
+                                  budget, trillions of                budget only
+                                  tokens
+                                                                      ➤ upsample high
+                                  ➤ unstructured,                     quality, in-domain,
+                                  diverse text                        even SFT data
+
+                                  ➤ use “best” data                   ➤ best use of
+                                  close to your                       good data that
+                                  compute budget                      isn’t enough for
+                                                                      pretraining
+
+
+
+                                                                              tokens
+          <10B tokens   Trillions of tokens              50B tokens
+Pretraining Data
+Mid-training Data
+
+● Instruction data
+
+ ● Synthetic data
+
+ ● Domain upsampling
+
+ ● New data sources
+   scarce at stage 1
+Improvement after mid-training
+       2
+
+
+
+
+OLMo2 on par or beer than Llama3, Qwen2.5
+Research Still Needed
+     Science of      Extend LMs        Use LMs in
+     LMs             Beyond Text       Real World
+
+                     LMs for
+     Improve LMs                       LM Agents
+                     Science
+
+     Build Next
+     generation of   LMs for Health    Planning
+     LMs
+
+     Test-time       Mitigate LMs      Eicient
+     Inference       Risk and Biases   Models
+     Thanks to my students
+the OLMo team, and collaborators
+
+
+
+
+         … and many more (ordered arbitrarily)
+Human Preference Evaluation
+
+
+
+
+             The largest studies for VLMs
+             with 325k pairwise comparisons
+             and 870 human annotators
+
